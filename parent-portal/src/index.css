@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* UI Design Brief — CSS variables */
+:root {
+  /* Brand */
+  --color-primary: #1B4332;
+  --color-primary-hover: #143727;
+  --color-accent: #D4A017;
+  --color-accent-light: #FEF3C7;
+  --color-primary-light: #D1FAE5;
+
+  /* Surfaces */
+  --color-bg: #F7F5F2;
+  --color-surface: #FFFFFF;
+  --color-surface-card: #FFFFFF;
+  --color-surface-2: #F0EDE8;
+  --color-border: #E2DDD8;
+  --color-border-strong: #C9C3BB;
+
+  /* Text */
+  --color-text: #1C1917;
+  --color-text-muted: #6B7280;
+  --color-text-faint: #9CA3AF;
+
+  /* Semantic */
+  --color-success: #16A34A;
+  --color-success-bg: #F0FDF4;
+  --color-warning: #D97706;
+  --color-warning-bg: #FFFBEB;
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEF2F2;
+  --color-info: #2563EB;
+  --color-info-bg: #EFF6FF;
+}
+
+html {
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Hanken Grotesk', sans-serif;
+  overflow-x: hidden;
+  min-width: 0;
+}
+
+*:focus-visible {
+  outline: 2px solid rgba(27, 67, 50, 0.35);
+  outline-offset: 2px;
+}
